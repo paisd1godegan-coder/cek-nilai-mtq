@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cek Nilai MTQ Pelajar SD Tingkat Kabupaten Bantul 2025">
+    <meta name="keywords" content="Cek Nilai MTQ, MTQ Bantul 2025, Nilai Peserta MTQ">
+    <title>Cek Nilai MTQ Bantul 2025</title>
+    <link rel="icon" type="image/png" href="https://i.imghippo.com/files/ZnpG6770LpA.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto+Mono:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #1A3C34;
+            --secondary-green: #2E4F47;
+            --gold: #D4A017;
+            --light-gold: #F5F6E8;
+            --white: #ffffff;
+            --dark-text: #1A3C34;
+            --error-red: #e74c3c;
+            --success-green: #2ecc71;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--primary-green), var(--gold));
+            background-image: url('https://i.ibb.co.com/Cpwy9Lv5/images-7.jpg');
+            background-blend-mode: overlay;
+            background-attachment: fixed;
+            color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header Styles */
+        header {
+            position: relative;
+            min-height: 100px;
+            margin-bottom: 30px;
+        }
+
+        .header-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .main-text {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--light-gold);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .sub-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--light-gold);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header img {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            margin-top: 5px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Top Bar Styles */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 10px 20px;
+            margin: 10px 0;
+            background: var(--primary-green);
+            border-radius: 12px;
+            font-size: 14px;
+        }
+
+        .date-container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: 600;
+            text-align: left;
+            flex: 1;
+        }
+
+        .clock-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-align: right;
+            justify-content: flex-end;
+            flex: 1;
+        }
+
+        .clock {
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-family: 'Roboto Mono', monospace;
+            font-size: 1.1rem;
+        }
+
+        .hijri-date {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--light-gold);
+            opacity: 0.9;
+        }
+
+        .date-separator {
+            margin: 0 5px;
+            color: var(--light-gold);
+            opacity: 0.7;
+        }
+
+        /* Card Styles */
+        .card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+            margin-bottom: 20px;
+            color: var(--dark-text);
+            width: 100%;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark-text);
+        }
+
+        .input-group {
+            position: relative;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            border-color: var(--gold);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.2);
+        }
+
+        .btn {
+            background: var(--gold);
+            color: var(--dark-text);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .alert {
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            display: none;
+        }
+
+        .alert-error {
+            background: #ffebee;
+            color: var(--error-red);
+            border-left: 4px solid var(--error-red);
+        }
+
+        .alert-success {
+            background: #e8f5e9;
+            color: var(--success-green);
+            border-left: 4px solid var(--success-green);
+        }
+
+        .dashboard {
+            display: none;
+        }
+
+        .participant-info {
+            background: var(--light-gold);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .info-item {
+            margin-bottom: 10px;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: var(--secondary-green);
+            font-size: 0.9rem;
+        }
+
+        .info-value {
+            font-weight: 700;
+            color: var(--dark-text);
+            font-size: 1rem;
+        }
+
+        .scores-section {
+            margin-top: 25px;
+        }
+
+        .scores-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .scores-table th {
+            background: var(--primary-green);
+            color: var(--light-gold);
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .scores-table td {
+            padding: 10px 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .scores-table tr:hover {
+            background: rgba(212, 160, 23, 0.1);
+        }
+
+        .total-score {
+            background: var(--light-gold);
+            font-weight: 700;
+            color: var(--dark-text);
+        }
+
+        .back-btn {
+            background: var(--secondary-green);
+            color: var(--white);
+            margin-top: 20px;
+        }
+
+        .back-btn:hover {
+            background: var(--primary-green);
+        }
+
+        .loader {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 30px;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid var(--light-gold);
+            border-top-color: var(--primary-green);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: var(--light-gold);
+            font-size: 0.9rem;
+            font-weight: 600;
+            width: 100%;
+            background: var(--primary-green);
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+            box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .nav-to-main {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .nav-btn {
+            background: var(--secondary-green);
+            color: var(--white);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary-green);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .lcp-members {
+            background: #e8f4fd;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #3498db;
+        }
+
+        .member-item {
+            padding: 8px 0;
+            border-bottom: 1px solid #d1e7f7;
+        }
+
+        .member-item:last-child {
+            border-bottom: none;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 10px;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .main-text {
+                font-size: 1.5rem;
+            }
+            
+            .sub-text {
+                font-size: 1rem;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .top-bar {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            header img {
+                max-height: 150px;
+                object-fit: cover;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-text">
+                <span class="main-text">Cek Nilai MTQ Bantul 2025</span>
+                <span class="sub-text">MTQ Pelajar SD Tingkat Kabupaten Bantul</span>
+            </div>
+            <img src="https://i.imghippo.com/files/ZLqy8057Q.png" alt="Header MTQ Bantul 2025" loading="lazy" onerror="this.src='https://via.placeholder.com/1200x200/1A3C34/D4A017?text=MTQ+Bantul+2025';">
+        </header>
+
+        <div class="top-bar">
+            <div class="date-container">
+                <span id="masehi-date"></span>
+                <span class="date-separator">/</span>
+                <span id="hijri-date"></span>
+            </div>
+            <div class="clock-container">
+                <div class="clock" id="clock"></div>
+            </div>
+        </div>
+
+        <div class="nav-to-main">
+            <a href="https://mtqsdbantul2025.blogspot.com" class="nav-btn">
+                <i class="fas fa-arrow-left"></i> Kembali ke Dashboard Utama
+            </a>
+        </div>
+
+        <div class="card" id="search-form">
+            <h2 class="card-title"><i class="fas fa-search"></i> Cari Nilai Peserta</h2>
+            
+            <div class="alert alert-error" id="error-alert">
+                <i class="fas fa-exclamation-circle"></i> <span id="error-message"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="participant-id">Nomor Peserta</label>
+                <div class="input-group">
+                    <input type="text" id="participant-id" placeholder="Masukkan nomor peserta (contoh: MTQ-1, LCP-1, MPS-1)" required>
+                </div>
+                <small style="color: var(--secondary-green); font-size: 0.85rem; margin-top: 5px; display: block;">
+                    Format: MTQ-1, Tartil-1, MHQ-1, Azan-1, Puitisasi-1, Pidato-1, LCP-1, Melukis-1
+                </small>
+            </div>
+            
+            <button class="btn" id="search-btn">
+                <i class="fas fa-search"></i> Cari Nilai
+            </button>
+        </div>
+
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>Mencari data peserta...</p>
+        </div>
+
+        <div class="card dashboard" id="dashboard">
+            <h2 class="card-title"><i class="fas fa-user"></i> Informasi Peserta</h2>
+            
+            <div class="participant-info">
+                <div class="info-grid" id="participant-info">
+                    <!-- Informasi peserta akan dimuat di sini -->
+                </div>
+            </div>
+
+            <!-- Section khusus untuk anggota LCP -->
+            <div class="lcp-members" id="lcp-members" style="display: none;">
+                <h3 class="card-title"><i class="fas fa-users"></i> Detail Anggota Tim</h3>
+                <div id="lcp-members-list">
+                    <!-- Daftar anggota LCP akan dimuat di sini -->
+                </div>
+            </div>
+            
+            <div class="scores-section">
+                <h3 class="card-title"><i class="fas fa-chart-bar"></i> Nilai Juri</h3>
+                
+                <div class="table-container">
+                    <table class="scores-table" id="scores-table">
+                        <thead>
+                            <tr>
+                                <th>Aspek Penilaian</th>
+                                <th>Nilai</th>
+                            </tr>
+                        </thead>
+                        <tbody id="scores-body">
+                            <!-- Data nilai akan dimuat di sini -->
+                        </tbody>
+                        <tfoot>
+                            <tr class="total-score">
+                                <td><strong>Total Nilai Akhir</strong></td>
+                                <td id="total-score"><strong>0</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+            
+            <button class="btn back-btn" id="back-btn">
+                <i class="fas fa-arrow-left"></i> Cari Peserta Lain
+            </button>
+        </div>
+
+        <footer>
+            MTQ Pelajar SD Tingkat Kabupaten Bantul Tahun 2025 - Powered by Google Sheets API
+        </footer>
+    </div>
+
+    <a href="https://wa.me/6285643238821?text=Halo%20panitia%20MTQ%20Bantul%202025,%20saya%20ingin%20bertanya%20tentang%20nilai..." class="whatsapp-float" target="_blank" aria-label="Hubungi via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        class HijriDateSystem {
+            constructor() {
+                this.cache = { data: null, lastFetch: null, cacheDuration: 864e5 };
+                this.initMonthMapping();
+            }
+            
+            initMonthMapping() {
+                this.monthMapping = {
+                    'Muharram': 'Muharam', 'Muḥarram': 'Muharam', 'Safar': 'Safar', 'Ṣafar': 'Safar',
+                    'Rabi al-awwal': 'Rabiulawal', 'Rabīʿ al-awwal': 'Rabiulawal', "Rabi' al-awwal": 'Rabiulawal',
+                    'Rabiul Awal': 'Rabiulawal', 'Rabi al-Awwal': 'Rabiulawal', 'Rabi al-thani': 'Rabiulakhir',
+                    'Rabīʿ al-thānī': 'Rabiulakhir', "Rabi' al-thani": 'Rabiulakhir', 'Rabiul Akhir': 'Rabiulakhir',
+                    'Rabi al-Akhir': 'Rabiulakhir', 'Rabi al-Thani': 'Rabiulakhir', 'Jumada al-awwal': 'Jumadilawal',
+                    'Jumādá al-ūlá': 'Jumadilawal', 'Jumada al-ula': 'Jumadilawal', 'Jumadil Awal': 'Jumadilawal',
+                    'Jumada al-Awwal': 'Jumadilawal', 'Jumada al-thani': 'Jumadilakhir', 'Jumādá al-ākhirah': 'Jumadilakhir',
+                    'Jumada al-akhirah': 'Jumadilakhir', 'Jumadil Akhir': 'Jumadilakhir', 'Jumada al-Akhir': 'Jumadilakhir',
+                    'Jumada al-Thani': 'Jumadilakhir', 'Rajab': 'Rajab', "Sha'ban": 'Syakban', 'Shaʿbān': 'Syakban',
+                    'Shaban': 'Syakban', 'Shaaban': 'Syakban', 'Ramadan': 'Ramadan', 'Ramaḍān': 'Ramadan',
+                    'Ramadhan': 'Ramadan', 'Ramadān': 'Ramadan', 'Shawwal': 'Syawal', 'Shawwāl': 'Syawal',
+                    'Syawal': 'Syawal', "Dhu al-Qi'dah": 'Zulkaidah', 'Dhū al-Qaʿdah': 'Zulkaidah',
+                    "Dhu al-Qa'dah": 'Zulkaidah', 'Zulkaidah': 'Zulkaidah', 'Dhū al-Qa‘dah': 'Zulkaidah',
+                    'Dhu al-Qa‘dah': 'Zulkaidah', 'Dhu al-Hijjah': 'Zulhijah', 'Dhū al-Ḥijjah': 'Zulhijah',
+                    'Zulhijah': 'Zulhijah', 'محرم': 'Muharam', 'صفر': 'Safar', 'ربيع الأول': 'Rabiulawal',
+                    'ربيع الثاني': 'Rabiulakhir', 'جمادى الأولى': 'Jumadilawal', 'جمادى الآخرة': 'Jumadilakhir',
+                    'رجب': 'Rajab', 'شعبان': 'Syakban', 'رمضان': 'Ramadan', 'شوال': 'Syawal',
+                    'ذو القعدة': 'Zulkaidah', 'ذو الحجة': 'Zulhijah'
+                };
+                
+                this.normalizedMapping = {};
+                Object.keys(this.monthMapping).forEach(key => {
+                    const normalizedKey = this.normalizeMonthKey(key);
+                    this.normalizedMapping[normalizedKey] = this.monthMapping[key];
+                });
+            }
+            
+            normalizeMonthKey(monthName) {
+                return monthName.toLowerCase().replace(/[^a-z0-9]/g, '').trim();
+            }
+            
+            async getHijriDate() {
+                if (this.isCacheValid()) {
+                    return this.cache.data;
+                }
+                
+                try {
+                    const hijriDate = await this.fetchHijriDateWithRetry();
+                    this.cache.data = hijriDate;
+                    this.cache.lastFetch = Date.now();
+                    return hijriDate;
+                } catch (error) {
+                    console.error('Error getting Hijri date:', error);
+                    return this.getFallbackHijriDate();
+                }
+            }
+            
+            isCacheValid() {
+                return this.cache.data && this.cache.lastFetch && 
+                    (Date.now() - this.cache.lastFetch) < this.cache.cacheDuration;
+            }
+            
+            async fetchHijriDateWithRetry(retries = 3) {
+                for (let attempt = 1; attempt <= retries; attempt++) {
+                    try {
+                        return await this.fetchHijriDate();
+                    } catch (error) {
+                        console.warn(`Attempt ${attempt} failed:`, error.message);
+                        if (attempt === retries) {
+                            throw error;
+                        }
+                        await new Promise(resolve => setTimeout(resolve, 1000 * attempt));
+                    }
+                }
+            }
+            
+            async fetchHijriDate() {
+                const now = new Date();
+                const year = now.getFullYear();
+                const month = now.getMonth() + 1;
+                const day = now.getDate();
+                
+                const response = await fetch(`https://api.aladhan.com/v1/gToH/${day}-${month}-${year}`);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                if (data.code === 200) {
+                    const hijri = data.data.hijri;
+                    const monthName = this.normalizeHijriMonth(hijri.month.en, hijri.month.ar);
+                    return `${hijri.day} ${monthName} ${hijri.year} H`;
+                } else {
+                    throw new Error(`API error: ${data.code}`);
+                }
+            }
+            
+            normalizeHijriMonth(englishName, arabicName) {
+                let monthName = this.monthMapping[englishName];
+                if (!monthName) {
+                    monthName = this.monthMapping[arabicName];
+                }
+                if (!monthName) {
+                    const normalizedKey = this.normalizeMonthKey(englishName);
+                    monthName = this.normalizedMapping[normalizedKey];
+                }
+                if (!monthName) {
+                    console.warn('Bulan tidak ditemukan dalam mapping:', {english: englishName, arabic: arabicName});
+                    monthName = englishName;
+                }
+                return monthName;
+            }
+            
+            getFallbackHijriDate() {
+                const now = new Date();
+                const hijriMonths = ['Muharam', 'Safar', 'Rabiulawal', 'Rabiulakhir', 'Jumadilawal', 
+                                    'Jumadilakhir', 'Rajab', 'Syakban', 'Ramadan', 'Syawal', 'Zulkaidah', 'Zulhijah'];
+                const hijriYear = 1446 + Math.floor((now.getFullYear() - 2024) * 0.97);
+                const hijriMonth = hijriMonths[now.getMonth()];
+                const hijriDay = now.getDate();
+                
+                return `${hijriDay} ${hijriMonth} ${hijriYear} H`;
+            }
+        }
+
+        class ScoreChecker {
+            constructor() {
+                this.WEB_APP_URL = 'https://script.google.com/macros/s/AKfycby10cy1OWRYCYBuyVjtAQHs1P0mqCqJiV8Fzu04SVtkpt8bU7CE9p6I465K1A_afLVP7w/exec';
+                this.hijriDateSystem = new HijriDateSystem();
+                this.init();
+            }
+
+            init() {
+                this.setupEventListeners();
+                this.startClock();
+                console.log('✅ ScoreChecker initialized with URL:', this.WEB_APP_URL);
+            }
+
+            setupEventListeners() {
+                document.getElementById('search-btn').addEventListener('click', () => this.searchParticipant());
+                document.getElementById('participant-id').addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') {
+                        this.searchParticipant();
+                    }
+                });
+                document.getElementById('back-btn').addEventListener('click', () => this.showSearchForm());
+            }
+
+            async searchParticipant() {
+                const participantId = document.getElementById('participant-id').value.trim();
+                console.log('🔍 Searching for:', participantId);
+                
+                if (!participantId) {
+                    this.showError('Harap masukkan nomor peserta');
+                    return;
+                }
+
+                // Validasi format dasar
+                const validFormats = ['MTQ-', 'MTtQ-', 'MHQ-', 'MAz-', 'MPS-', 'LPP-', 'LCP-', 'LMI-'];
+                const isValidFormat = validFormats.some(format => participantId.startsWith(format));
+                
+                if (!isValidFormat) {
+                    this.showError('Format nomor peserta tidak valid. Gunakan format: MTQ-1, LCP-1, dll');
+                    return;
+                }
+
+                this.showLoader();
+                this.hideError();
+
+                try {
+                    console.log('📡 Fetching data...');
+                    const data = await this.fetchParticipantData(participantId);
+                    console.log('📦 Response data:', data);
+                    
+                    // Handle berbagai tipe response
+                    if (data && data.success) {
+                        console.log('✅ Data found, displaying...');
+                        this.displayParticipantData(data);
+                        this.showDashboard();
+                    } else if (data && data.error) {
+                        console.log('❌ Error in response:', data.error);
+                        this.showError(data.error);
+                    } else {
+                        console.log('❌ Unexpected response:', data);
+                        this.showError('Format response tidak dikenali');
+                    }
+                } catch (error) {
+                    console.error('💥 Fetch error:', error);
+                    this.showError(error.message || 'Terjadi kesalahan saat mengambil data. Silakan coba lagi.');
+                } finally {
+                    this.hideLoader();
+                }
+            }
+
+            async fetchParticipantData(participantId) {
+                const originalUrl = `${this.WEB_APP_URL}?id=${encodeURIComponent(participantId)}`;
+                
+                // Coba beberapa metode secara berurutan
+                const methods = [
+                    () => this.fetchWithJsonp(participantId),
+                    () => this.fetchWithCorsProxy(originalUrl),
+                    () => this.fetchDirect(originalUrl)
+                ];
+                
+                for (let i = 0; i < methods.length; i++) {
+                    try {
+                        console.log(`🔄 Trying method ${i + 1}...`);
+                        const data = await methods[i]();
+                        console.log(`✅ Method ${i + 1} success`);
+                        return data;
+                    } catch (error) {
+                        console.warn(`❌ Method ${i + 1} failed:`, error.message);
+                        if (i === methods.length - 1) throw error;
+                    }
+                }
+            }
+
+            // Method 1: JSONP untuk bypass CORS
+            fetchWithJsonp(participantId) {
+                return new Promise((resolve, reject) => {
+                    const callbackName = 'jsonp_callback_' + Math.round(100000 * Math.random());
+                    const url = `${this.WEB_APP_URL}?id=${encodeURIComponent(participantId)}&callback=${callbackName}`;
+                    
+                    console.log('🎯 JSONP URL:', url);
+                    
+                    // Setup callback function
+                    window[callbackName] = function(data) {
+                        console.log('📨 JSONP response received:', data);
+                        // Cleanup
+                        delete window[callbackName];
+                        if (script.parentNode) {
+                            document.body.removeChild(script);
+                        }
+                        resolve(data);
+                    };
+                    
+                    // Create script element
+                    const script = document.createElement('script');
+                    script.src = url;
+                    
+                    // Handle errors
+                    script.onerror = function() {
+                        console.error('❌ JSONP script failed to load');
+                        delete window[callbackName];
+                        if (script.parentNode) {
+                            document.body.removeChild(script);
+                        }
+                        reject(new Error('JSONP request failed'));
+                    };
+                    
+                    // Timeout handling
+                    const timeoutId = setTimeout(() => {
+                        if (window[callbackName]) {
+                            console.error('⏰ JSONP timeout');
+                            delete window[callbackName];
+                            if (script.parentNode) {
+                                document.body.removeChild(script);
+                            }
+                            reject(new Error('JSONP timeout'));
+                        }
+                    }, 15000); // 15 second timeout
+                    
+                    // Cleanup timeout on success
+                    const originalCallback = window[callbackName];
+                    window[callbackName] = function(data) {
+                        clearTimeout(timeoutId);
+                        originalCallback(data);
+                    };
+                    
+                    // Inject script
+                    document.body.appendChild(script);
+                    console.log('📤 JSONP script injected');
+                });
+            }
+
+            // Method 2: CORS Proxy
+            async fetchWithCorsProxy(url) {
+                // Coba beberapa CORS proxy
+                const proxies = [
+                    'https://api.allorigins.win/raw?url=',
+                    'https://corsproxy.io/?',
+                    'https://proxy.cors.sh/'
+                ];
+                
+                for (const proxy of proxies) {
+                    try {
+                        const proxyUrl = proxy + encodeURIComponent(url);
+                        console.log('🔗 Trying CORS proxy:', proxy);
+                        
+                        const response = await fetch(proxyUrl, {
+                            method: 'GET',
+                            headers: {
+                                'Accept': 'application/json'
+                            }
+                        });
+                        
+                        if (!response.ok) {
+                            throw new Error(`Proxy error: ${response.status}`);
+                        }
+                        
+                        const data = await response.json();
+                        console.log('✅ CORS proxy success');
+                        return data;
+                    } catch (error) {
+                        console.warn('❌ CORS proxy failed:', error.message);
+                        continue;
+                    }
+                }
+                
+                throw new Error('All CORS proxies failed');
+            }
+
+            // Method 3: Direct fetch (fallback)
+            async fetchDirect(url) {
+                console.log('🌐 Direct fetch attempt:', url);
+                const response = await fetch(url);
+                
+                if (!response.ok) {
+                    throw new Error(`Direct fetch error: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                return data;
+            }
+
+            displayParticipantData(data) {
+                console.log('🎨 Displaying data:', data);
+                const participant = data.participant;
+                const scores = data.scores;
+                
+                // Tampilkan informasi peserta
+                const infoContainer = document.getElementById('participant-info');
+                
+                const displayFields = [
+                    { key: 'No Peserta', label: 'Nomor Peserta' },
+                    { key: 'Nama', label: 'Nama' },
+                    { key: 'Jenis Kelamin', label: 'Jenis Kelamin' },
+                    { key: 'Asal Sekolah', label: 'Asal Sekolah' },
+                    { key: 'Kapanewon', label: 'Kapanewon' },
+                    { key: 'Cabang Lomba', label: 'Cabang Lomba' },
+                    { key: 'Jumlah Anggota', label: 'Jumlah Anggota' },
+                    { key: 'Anggota', label: 'Posisi' }
+                ];
+                
+                let infoHTML = '';
+                
+                displayFields.forEach(field => {
+                    if (participant[field.key]) {
+                        infoHTML += `
+                            <div class="info-item">
+                                <div class="info-label">${field.label}</div>
+                                <div class="info-value">${participant[field.key]}</div>
+                            </div>
+                        `;
+                    }
+                });
+
+                infoContainer.innerHTML = infoHTML;
+
+                // Tampilkan detail anggota untuk LCP
+                if (participant['Detail Anggota'] && participant['Cabang Lomba'] === 'Lomba Cerdas Cermat PAI') {
+                    const lcpContainer = document.getElementById('lcp-members');
+                    const lcpList = document.getElementById('lcp-members-list');
+                    
+                    let membersHTML = '';
+                    participant['Detail Anggota'].forEach((member, index) => {
+                        membersHTML += `
+                            <div class="member-item">
+                                <strong>${member.Anggota || 'Anggota ' + (index + 1)}</strong><br>
+                                Nama: ${member.Nama || '-'}<br>
+                                Asal: ${member['Asal Sekolah'] || '-'}
+                            </div>
+                        `;
+                    });
+                    
+                    lcpList.innerHTML = membersHTML;
+                    lcpContainer.style.display = 'block';
+                } else {
+                    document.getElementById('lcp-members').style.display = 'none';
+                }
+
+                // Tampilkan nilai - Handle type safety
+                const scoresBody = document.getElementById('scores-body');
+                let totalScore = 0;
+                
+                // Cek apakah ada scores dan bukan placeholder
+                const hasScores = scores && scores.length > 0;
+                const isPlaceholder = hasScores && 
+                    scores[0].aspek === 'Informasi' && 
+                    typeof scores[0].nilai === 'string' && 
+                    scores[0].nilai.includes('Belum ada');
+                
+                if (hasScores && !isPlaceholder) {
+                    scoresBody.innerHTML = scores.map(score => {
+                        // Cari nilai akhir untuk ditampilkan di footer
+                        if (score.aspek === 'Nilai Akhir' || (score.aspek && score.aspek.includes('Nilai Akhir'))) {
+                            totalScore = parseFloat(score.nilai) || 0;
+                        }
+                        
+                        // Format nilai dengan aman
+                        let nilaiDisplay;
+                        if (typeof score.nilai === 'number') {
+                            nilaiDisplay = score.nilai.toFixed(2);
+                        } else if (typeof score.nilai === 'string') {
+                            nilaiDisplay = score.nilai;
+                        } else {
+                            nilaiDisplay = '0';
+                        }
+                        
+                        return `
+                            <tr>
+                                <td>${score.aspek}</td>
+                                <td>${nilaiDisplay}</td>
+                            </tr>
+                        `;
+                    }).join('');
+                } else {
+                    scoresBody.innerHTML = `
+                        <tr>
+                            <td colspan="2" style="text-align: center; color: #666; font-style: italic;">
+                                <i class="fas fa-info-circle"></i> Belum ada nilai yang diinput oleh panitia
+                            </td>
+                        </tr>
+                    `;
+                }
+
+                // Tampilkan total nilai akhir
+                document.getElementById('total-score').innerHTML = `<strong>${totalScore.toFixed(2)}</strong>`;
+            }
+
+            showSearchForm() {
+                document.getElementById('search-form').style.display = 'block';
+                document.getElementById('dashboard').style.display = 'none';
+                document.getElementById('participant-id').value = '';
+                this.hideError();
+            }
+
+            showDashboard() {
+                document.getElementById('search-form').style.display = 'none';
+                document.getElementById('dashboard').style.display = 'block';
+            }
+
+            showLoader() {
+                document.getElementById('loader').style.display = 'flex';
+            }
+
+            hideLoader() {
+                document.getElementById('loader').style.display = 'none';
+            }
+
+            showError(message) {
+                console.error('🚨 Error:', message);
+                const errorAlert = document.getElementById('error-alert');
+                document.getElementById('error-message').textContent = message;
+                errorAlert.style.display = 'block';
+            }
+
+            hideError() {
+                document.getElementById('error-alert').style.display = 'none';
+            }
+
+            async startClock() {
+                setInterval(() => this.updateClock(), 1000);
+                this.updateClock();
+            }
+            
+            async updateClock() {
+                let masehiDate = new Date().toLocaleDateString('id-ID', {
+                    weekday: 'long',
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                    timeZone: 'Asia/Jakarta'
+                }).replace(/Minggu/g, 'Ahad');
+                
+                document.getElementById('masehi-date').textContent = masehiDate;
+                
+                const time = new Date().toLocaleTimeString('id-ID', {
+                    timeZone: 'Asia/Jakarta',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: false
+                }).replace(/\./g, ':');
+                
+                document.getElementById('clock').textContent = time;
+                document.getElementById('hijri-date').textContent = await this.hijriDateSystem.getHijriDate();
+            }
+        }
+
+        // Inisialisasi aplikasi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 MTQ Score Checker loaded');
+            new ScoreChecker();
+        });
+    </script>
+</body>
+</html>
